@@ -28,6 +28,8 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
     
       - name: Install Markspresso
         run: lucli module install markspresso
@@ -41,7 +43,7 @@ jobs:
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: docs  # TODO: adjust if your output dir changes
+          path: public
 
   deploy:
     name: Deploy to GitHub Pages

@@ -39,7 +39,7 @@
     }
   },
   "name": "LuCLI Presentation",
-  "baseUrl": "http://localhost:6969",
+  "baseUrl": "https://cybersonic.github.io/lucli-presentation/",
   "paths": {
     "content": "content",
     "output": "public",
