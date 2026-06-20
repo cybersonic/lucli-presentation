@@ -1,0 +1,50 @@
+{
+  "globals": {
+    "footer": "LuCLI.dev at CFCamp · Mark Drew · Powered by Markspresso, Lucee and ❤️"
+  },
+  "build": {
+    "prettyUrls": true,
+    "defaultLayout": "page",
+    "latestPostsCount": 5,
+    "includeDrafts": false
+  },
+  "socialImages": {
+    "height": 630,
+    "enabled": false,
+    "outputDir": "social-images",
+    "backgroundStartColor": "#0f172a",
+    "width": 1200,
+    "backgroundEndColor": "#1d4ed8",
+    "titleMaxLines": 3,
+    "descriptionMaxLines": 3,
+    "useRelativeInDev": false,
+    "overrideOgImage": false,
+    "accentColor": "#60a5fa"
+  },
+  "collections": {
+    "posts": {
+      "permalink": "/posts/:slug/",
+      "path": "posts",
+      "layout": "post",
+      "feed": {
+        "limit": 20,
+        "enabled": true,
+        "formats": [
+          "rss",
+          "atom"
+        ],
+        "title": "",
+        "description": ""
+      }
+    }
+  },
+  "name": "LuCLI Presentation",
+  "baseUrl": "http://localhost:6969",
+  "paths": {
+    "content": "content",
+    "output": "public",
+    "layouts": "layouts",
+    "assets": "assets"
+  },
+  "theme": "presentation"
+}

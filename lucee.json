@@ -1,0 +1,9 @@
+{
+  "webroot": "./public",
+  "name": "lucli_presentation",
+  "lucee": { "version": "6.2.2.91" },
+  "port": 6969,
+  "enableLucee": false,
+  "openBrowser": true
+  
+}

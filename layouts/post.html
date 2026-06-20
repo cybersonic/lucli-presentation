@@ -1,0 +1,29 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>{{ title }}</title>
+    <style>
+      body { margin: 0; font-family: sans-serif; }
+      .site-wrapper { display: flex; min-height: 100vh; }
+      .docs-nav { width: 250px; padding: 1rem; background: #f5f5f5; border-right: 1px solid #ddd; flex-shrink: 0; }
+      .docs-nav ul { list-style: none; padding-left: 0; }
+      .docs-nav ul ul { padding-left: 1rem; }
+      .docs-nav li.active > a { font-weight: bold; color: #0066cc; }
+      .content-area { flex: 1; display: flex; flex-direction: column; }
+      article { flex: 1; padding: 2rem; max-width: 900px; }
+    </style>
+  </head>
+  <body>
+    <div class="site-wrapper">
+      {{ include "partials/header.html" }}
+      <div class="content-area">
+        <article>
+          <h1>{{ title }}</h1>
+          {{ content }}
+        </article>
+        {{ include "partials/footer.html" }}
+      </div>
+    </div>
+  </body>
+</html>
